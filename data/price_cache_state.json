@@ -1,38 +1,38 @@
 {
   "000660.KS": {
-    "full_session": "2026-12-23",
-    "sha256": "81ed4068ecce5d0a9d18bf1a69c0e1054815403a4bd491baae20cab1deb30994",
-    "start": "2025-06-21"
+    "full_session": "2026-12-24",
+    "sha256": "eba923cae585777f051e1a27bbfc58dafc3f919ccd5f879de3052587dbdfa431",
+    "start": "2025-06-22"
   },
   "0981.HK": {
-    "full_session": "2026-12-23",
-    "sha256": "c9729ce34ddc3557eb34ed63101bad39d95a11493d5d64a73063e7e1c9711482",
-    "start": "2025-06-21"
+    "full_session": "2026-12-24",
+    "sha256": "a7306b1ce3c0f85293e105a1faae1a3f1cba34273658e3d05094c156a37f4d3f",
+    "start": "2025-06-22"
   },
   "108490.KQ": {
-    "full_session": "2026-12-23",
-    "sha256": "d401c1644c8253fac54c8e46a311e670e168435dbf9d41742d4f0d772ccfd157",
-    "start": "2025-06-21"
+    "full_session": "2026-12-24",
+    "sha256": "8ffc496bba167f516c162525507ecbb6cd9d6a343128127839a026dc26b5e298",
+    "start": "2025-06-22"
   },
   "3388.HK": {
-    "full_session": "2026-12-23",
-    "sha256": "965a674e4957f6b6604af5e39a14b29c1e6f5b0e8055fbc9af0926655b9d344b",
-    "start": "2025-06-21"
+    "full_session": "2026-12-24",
+    "sha256": "eb9ba218f64b54b69f1c104ca0b71fdf28040ef436b1cb90d284118d808ea079",
+    "start": "2025-06-22"
   },
   "ABBN.SW": {
-    "full_session": "2026-12-18",
-    "sha256": "650b44fe886820fdfac55268769b13b3db11c05ee52495d451010dad4d84cd4d",
-    "start": "2025-06-16"
+    "full_session": "2026-12-23",
+    "sha256": "89203114b2484a644f1561d0b9008aed2f34f091e3deedba0f85c894a075adb9",
+    "start": "2025-06-21"
   },
   "ABBNY": {
-    "full_session": "2026-12-23",
-    "sha256": "4c53c09614886b5965de261fa7a4e94a1734c93583e1673087a21ef97641ab4e",
-    "start": "2025-06-21"
+    "full_session": "2026-12-24",
+    "sha256": "8aa2c040d23899fe6804757ad8f243789b45a3ebcf4a798c7ef472bad7592c64",
+    "start": "2025-06-22"
   },
   "ABCL": {
-    "full_session": "2026-12-23",
-    "sha256": "45118f8b448a30e76b1bdb996ea5e50be4eefc516863ce4933238c683b9c919f",
-    "start": "2025-06-21"
+    "full_session": "2026-12-24",
+    "sha256": "5c95e02b1b7d665c2015d1d3059960cfeb5705c517e8cb326fcdef5d7f7a19e2",
+    "start": "2025-06-22"
   },
   "AD.AS": {
     "full_session": "2026-12-18",
@@ -45,14 +45,14 @@
     "start": "2025-06-16"
   },
   "AEVA": {
-    "full_session": "2026-12-23",
-    "sha256": "20025d7cb637630c5571497940457030dc0131553ed39b31f1b99a20964bd1e2",
-    "start": "2025-06-21"
+    "full_session": "2026-12-24",
+    "sha256": "e64bb49843f1a7cec5d54e5c0e55ed3340d703eede1f799a96eb8d71cb8116ec",
+    "start": "2025-06-22"
   },
   "AI": {
-    "full_session": "2026-12-23",
-    "sha256": "64365a229bcb90534af11d4eda76d159b5430408afdf43f57cb61f9dc0c3ae2d",
-    "start": "2025-06-21"
+    "full_session": "2026-12-24",
+    "sha256": "137e3568f06b0bbab8a6c6a16c7aee0ddffb0f1ef2ac9e7d02fd6c8496bf9362",
+    "start": "2025-06-22"
   },
   "AKE.PA": {
     "full_session": "2026-12-18",
@@ -60,44 +60,44 @@
     "start": "2025-06-16"
   },
   "ALB": {
-    "full_session": "2026-12-22",
-    "sha256": "4cf79c99fc7990c24bb24af4b1973269dee2c8651a1ec16b73e3eaa29a0b4270",
-    "start": "2025-06-20"
+    "full_session": "2026-12-24",
+    "sha256": "0835af64f14fb8fb29820527cd55aeeba7356fce1f2a66d7fd297a28fe5799c8",
+    "start": "2025-06-22"
   },
   "AMAT": {
-    "full_session": "2026-12-22",
-    "sha256": "32f3169c4a29420ca2a0ceedb0d392fe15be7323cbd39532fa0911de487ef82b",
-    "start": "2025-06-20"
+    "full_session": "2026-12-24",
+    "sha256": "e8e6bc1b11db5f90871845b2542d75dadf93cfe38b3937afc93d18a68a822b08",
+    "start": "2025-06-22"
   },
   "AMD": {
-    "full_session": "2026-12-23",
-    "sha256": "fa35823056ac34abf638cbd37f359a81753af1f1672f8cdd28fdbf989a0ad7cd",
-    "start": "2025-06-21"
+    "full_session": "2026-12-24",
+    "sha256": "d7632df780d4bba3ad743cf5c6101e67e20f1e98657ca75cbe9c279c0a8cc0f1",
+    "start": "2025-06-22"
   },
   "AMZN": {
-    "full_session": "2026-12-23",
-    "sha256": "0554e823d3fe2d3c920f59f8b9a97f7d1ea500cc5c40b2ea4d24bf9d98e46211",
-    "start": "2025-06-21"
+    "full_session": "2026-12-24",
+    "sha256": "184a3df887e518fafa9a75f241757f9c00129b25b68c4fef60203e9ce6115b5f",
+    "start": "2025-06-22"
   },
   "ANET": {
-    "full_session": "2026-12-23",
-    "sha256": "410f4f80467ab2432edd9c07308554f20da2334037ff1cf2369215c108f3f0a6",
-    "start": "2025-06-21"
+    "full_session": "2026-12-24",
+    "sha256": "4be37a25139665f1d57bb0a8d6f339fb6195ebf0306fc880cedd2bb18d4d2cda",
+    "start": "2025-06-22"
   },
   "ANIC.L": {
-    "full_session": "2026-12-18",
-    "sha256": "b3c070dc0a5e48f0201bba3ecb15bf617d7685b4518a4023cd09f4e35ef7722e",
-    "start": "2025-06-16"
+    "full_session": "2026-12-24",
+    "sha256": "7032d9aed9e76d5b055a1f5b51e45fb680fef0dee156c50c79760f39f0a500f1",
+    "start": "2025-06-22"
   },
   "APLD": {
-    "full_session": "2026-12-23",
-    "sha256": "134061c0b03811a6ffad10104284e9b995ba369096ba18bce5a1ba8115ef7cc5",
-    "start": "2025-06-21"
+    "full_session": "2026-12-24",
+    "sha256": "43fdf482be9f8dd1ee811f2d564204f1acce1749fd28b55ab7cd0bf225734f67",
+    "start": "2025-06-22"
   },
   "ASML": {
-    "full_session": "2026-12-22",
-    "sha256": "de17b255e551caeca969981d6d5cbc3690b81be098ce116440d019ef34531eb2",
-    "start": "2025-06-20"
+    "full_session": "2026-12-24",
+    "sha256": "156c5319ced58624816633da29704e24e618f5bf07e94c8170b63c1346594924",
+    "start": "2025-06-22"
   },
   "ATKR": {
     "full_session": "2026-10-16",
@@ -105,159 +105,159 @@
     "start": "2025-04-14"
   },
   "AVGO": {
-    "full_session": "2026-12-22",
-    "sha256": "a82827c6fe6d9deb81ed6e6397597c4087b9a87546e5e02788dbb4733d7d1c43",
-    "start": "2025-06-20"
+    "full_session": "2026-12-24",
+    "sha256": "a584fa51d5b4bb3d355b0783142e937a6243978e5302666f7369496cc5cde2e4",
+    "start": "2025-06-22"
   },
   "BAS.DE": {
-    "full_session": "2026-12-18",
-    "sha256": "af61d59f0f450e7ac84a08eecbdc1637b020488a4b4656d9ad817c5d81f6160b",
-    "start": "2025-06-16"
+    "full_session": "2026-12-23",
+    "sha256": "993a3c492529f4a64f16b30b714a7098833b89016e55a4b1e918e77ca155fd69",
+    "start": "2025-06-21"
   },
   "BBAI": {
-    "full_session": "2026-12-23",
-    "sha256": "53a48990a8b7e1e6ec9e37619f3ff0b4f959752bcb1b897aab9ab07c18d3cf6c",
-    "start": "2025-06-21"
+    "full_session": "2026-12-24",
+    "sha256": "b0ec6e996196904c008530e57ce3fdde95efe92bf09f875450f0dd62b52c1dc2",
+    "start": "2025-06-22"
   },
   "BE": {
-    "full_session": "2026-12-23",
-    "sha256": "3e12de17e720b3065651f48d7a1d0dd12fc4c18bed57cbf353a0cbd89db1ba50",
-    "start": "2025-06-21"
+    "full_session": "2026-12-24",
+    "sha256": "a64c4667cb91207e75dcf86602fadcbde20c2b396e4d866c597fc2e2377688d2",
+    "start": "2025-06-22"
   },
   "BILL": {
-    "full_session": "2026-12-22",
-    "sha256": "cd6e82b09783c76c1aa4c89684753ed6b91f80a8f592a7021f16d36561ebaf43",
-    "start": "2025-06-20"
+    "full_session": "2026-12-24",
+    "sha256": "526bd5a4d3b55799770970e900c99427b70e3d90a702cb4789c28b2530d037af",
+    "start": "2025-06-22"
   },
   "BTC-USD": {
-    "full_session": "2026-12-19",
-    "sha256": "b415d664fd868caf250427eb5091da347da2e14ac3f0265854c4ae2e667fb7ad",
-    "start": "2025-06-17"
+    "full_session": "2026-12-23",
+    "sha256": "1aa3d24abac421f747ccfdc376ddb64c0d126caa8015e30d0e6ddfc513ba6777",
+    "start": "2025-06-21"
   },
   "CDNS": {
-    "full_session": "2026-12-23",
-    "sha256": "0e49fd6bf91ba3f4bac17a49d7d54e76f57e2d50674d0d92eed5a0d4c07fb362",
-    "start": "2025-06-21"
+    "full_session": "2026-12-24",
+    "sha256": "0210eaa94cb4a4a00cc4d4e9773623088e2dbc1b6d4f4907c00f82409039743c",
+    "start": "2025-06-22"
   },
   "CEG": {
-    "full_session": "2026-12-22",
-    "sha256": "7ab271fbe46ce21c496a0bda95c2f067d890192872d03eb2d9b17a6f09d0aabe",
-    "start": "2025-06-20"
+    "full_session": "2026-12-24",
+    "sha256": "7f02cfc0357a6ff01be4aeedb470d1694513e3dafeea984dc5e2708f8b42740d",
+    "start": "2025-06-22"
   },
   "CIFR": {
-    "full_session": "2026-12-23",
-    "sha256": "8b70d51b974626d4d68185413d28bdbbf08fc44b998a8397e22948a6a5aa738e",
-    "start": "2025-06-21"
+    "full_session": "2026-12-24",
+    "sha256": "aa72c634d414003af2aad9cfd9005fbf08863b134c384a0417cc3fe565c514aa",
+    "start": "2025-06-22"
   },
   "COIN": {
-    "full_session": "2026-12-23",
-    "sha256": "4539ffc7f959ac40fcc5ef176bbb45dd64c2609ad69316620338aaaa8343d048",
-    "start": "2025-06-21"
+    "full_session": "2026-12-24",
+    "sha256": "6ac6e9af204399bc810c579ae8459a761e8d11ce47d34e47f4c2c0fe7bd0b56f",
+    "start": "2025-06-22"
   },
   "CRDO": {
-    "full_session": "2026-12-23",
-    "sha256": "34310ab0cc66587e8c8ce2d997045c6305418cf4d170cf0289721b160cdfdd41",
-    "start": "2025-06-21"
+    "full_session": "2026-12-24",
+    "sha256": "16dc796331a74b38400a42c2fb27f80d7c5a1960a59cafb28701e4bef16e60d9",
+    "start": "2025-06-22"
   },
   "CRML": {
-    "full_session": "2026-12-23",
-    "sha256": "0195f046c65158ca915a02e922ba583a80f6efa70c731ad9ea3987355b4d3eca",
-    "start": "2025-06-21"
+    "full_session": "2026-12-24",
+    "sha256": "7cbd7176b17fe2bf37d7a96a63d20b94a2e78d48adff9604c08b8906b5f6cb2f",
+    "start": "2025-06-22"
   },
   "CROX": {
-    "full_session": "2026-12-23",
-    "sha256": "8a97933dc2d0d1285d9536fa923507c4ad80c6997c48a7b6792342aa066dd205",
-    "start": "2025-06-21"
+    "full_session": "2026-12-24",
+    "sha256": "9cc7a24a063aa1bcaa6a152dd4175f877f41ab83592b0251893401042052f703",
+    "start": "2025-06-22"
   },
   "CRSR": {
-    "full_session": "2026-12-23",
-    "sha256": "480184f65eef8068f7800f28dcbcb2340dd9aed40c2e7bcffea5dfd7fcbb7e0c",
-    "start": "2025-06-21"
+    "full_session": "2026-12-24",
+    "sha256": "94756e849004f11455beb07115e623509a7cbfe4ae7c8f1b1246b299105aaaf9",
+    "start": "2025-06-22"
   },
   "CRWD": {
-    "full_session": "2026-12-23",
-    "sha256": "74e4df444b3a75275b590f09f55e10719ade4744352c3d95bb20ce51fc9d2604",
-    "start": "2025-06-21"
+    "full_session": "2026-12-24",
+    "sha256": "9273a44549c1414d6d83e20ddb7480b09ddcb42aa3fd49144767eaadedb3ca22",
+    "start": "2025-06-22"
   },
   "CSIQ": {
-    "full_session": "2026-12-23",
-    "sha256": "2640f84a2c8cac3598ed4219b9e2e548d2b4556f7a70856e852934c25a59958f",
-    "start": "2025-06-21"
+    "full_session": "2026-12-24",
+    "sha256": "49d53ddb0c0d67e6ca66e522dc9994ac2f41a375d7cada3df817f79d9332f009",
+    "start": "2025-06-22"
   },
   "CSL": {
-    "full_session": "2026-12-22",
-    "sha256": "e7ad7b4f76b03a61d1aa5ac3405b32dbb17399caa9ea1a8e3f98fad36ca92a16",
-    "start": "2025-06-20"
+    "full_session": "2026-12-24",
+    "sha256": "c8019c940cdbfe034cc3a6aaf32b23692c5a4187cd3846016865e37f7854b9c4",
+    "start": "2025-06-22"
   },
   "DDD": {
-    "full_session": "2026-12-23",
-    "sha256": "9ad0122ef3f944cd7755a1dc283053e8e1cdc4b82d522cc793753e4bfd2bf4be",
-    "start": "2025-06-21"
+    "full_session": "2026-12-24",
+    "sha256": "fb47fb4b2373ad1491725d1df3f72e910144b88a23ac3041f1b53827c6349ae2",
+    "start": "2025-06-22"
   },
   "DDOG": {
-    "full_session": "2026-12-23",
-    "sha256": "7dba9f5beb5a479933e05cbbe5b8d0cff3b711f427b4505c9ebb644e1035a1fe",
-    "start": "2025-06-21"
+    "full_session": "2026-12-24",
+    "sha256": "b8e670220946fa21eb597269d3750672cdb9909313c3ec8d73ad3b8a54af55e1",
+    "start": "2025-06-22"
   },
   "DLO": {
-    "full_session": "2026-12-23",
-    "sha256": "507edc4ee1bc74da31e8b7ea7cc9d52916b2378d9a0bb47adceedf12d231109d",
-    "start": "2025-06-21"
+    "full_session": "2026-12-24",
+    "sha256": "6947a70c9c9be7fd0e847fecca000c44ba17f4560528c3aba1cf080dab1f59c1",
+    "start": "2025-06-22"
   },
   "DNA": {
-    "full_session": "2026-12-23",
-    "sha256": "a524e350f9b763f89702bcff51c2b9f7fbb0dc0b6bea6d4326ce0fcd13675083",
-    "start": "2025-06-21"
+    "full_session": "2026-12-24",
+    "sha256": "b08b1f9627f6a6271a281c866c410ab1f188fd9c35503c6e3421062e04dc0b73",
+    "start": "2025-06-22"
   },
   "DPZ": {
-    "full_session": "2026-12-22",
-    "sha256": "8cb757c7ec53d99b858b7a69cdf7655a3db542eb3c3ac0076df46f76eece6aa4",
-    "start": "2025-06-20"
+    "full_session": "2026-12-24",
+    "sha256": "5f5bb2c85496fdea3c939ded9405502b116c24978bc3d3c92405c0deb0e32bd8",
+    "start": "2025-06-22"
   },
   "ENPH": {
-    "full_session": "2026-12-23",
-    "sha256": "b22c1f3272a00cca46f387e8965d044cc6df8b7c32f0e1a145bff271e05e532d",
-    "start": "2025-06-21"
+    "full_session": "2026-12-24",
+    "sha256": "d1ce740731d230069b21e2e6b34a609b8bbc2236ebc69bafb25a5a85fea5ee32",
+    "start": "2025-06-22"
   },
   "ENVX": {
-    "full_session": "2026-12-23",
-    "sha256": "253344ff434a1661f64b3b679968cd6c04906711ca1825ad90a79376fc076813",
-    "start": "2025-06-21"
+    "full_session": "2026-12-24",
+    "sha256": "8ffb2c822cbf165f8b3d1f349369123462e22bc2aaae5227e758e096d3fe2ad9",
+    "start": "2025-06-22"
   },
   "EOSE": {
-    "full_session": "2026-12-23",
-    "sha256": "69153d9e3750d9a08f66e39372fdf006c58c3445b84717771fe3b63f15787455",
-    "start": "2025-06-21"
+    "full_session": "2026-12-24",
+    "sha256": "5573b90e21c92844132ca04a761651297ce17c169f16f011e092e5c8ddf0f231",
+    "start": "2025-06-22"
   },
   "ETN": {
-    "full_session": "2026-12-22",
-    "sha256": "1b5cb73e65747f19021c55b43aa9284110ef1d5d0d6fc16e821d742a2bc462c5",
-    "start": "2025-06-20"
+    "full_session": "2026-12-24",
+    "sha256": "cff295f1f96183e38cbc83eeaa21734210894003d2c910227dff30a328e82bcc",
+    "start": "2025-06-22"
   },
   "EVK.DE": {
-    "full_session": "2026-12-18",
-    "sha256": "b3f88e94c8c89f039d697d6a32804705bfeb230d2c6a9ddd96decafab7bfb7ed",
-    "start": "2025-06-16"
+    "full_session": "2026-12-23",
+    "sha256": "b91e0083de7af8f07e399bcafa06d6ea1368e4bf11c52f034a4b9f2aba782f6e",
+    "start": "2025-06-21"
   },
   "FCEL": {
-    "full_session": "2026-12-23",
-    "sha256": "045fe188a03cec2eee3791f074ba358580cbf4a5dc64cfe644ae4d1d7ced3d37",
-    "start": "2025-06-21"
+    "full_session": "2026-12-24",
+    "sha256": "f46c384fcf5097c6391a8cae98d230f2d825f3b7f8a1bcb64f76cc41e6bedaee",
+    "start": "2025-06-22"
   },
   "FCX": {
-    "full_session": "2026-12-22",
-    "sha256": "9ed4317f1ec79eac0f3c7169b636613c9d6cdbe48351ca0b8832aac93d38fe8f",
-    "start": "2025-06-20"
+    "full_session": "2026-12-24",
+    "sha256": "df173829baba3cd62cd8c467bf3887aee160fc86ad4679e6390ed2ebf4884e51",
+    "start": "2025-06-22"
   },
   "FISV": {
-    "full_session": "2026-12-23",
-    "sha256": "46e4f15d5a2508bb679fe3d9143f5f34c1afea452396ab5d54a62025a7a22602",
-    "start": "2025-06-21"
+    "full_session": "2026-12-24",
+    "sha256": "bf83b30ff2fc16cb93483a6c145ad7914c0be38e770391b69c9f138340071e56",
+    "start": "2025-06-22"
   },
   "FLNC": {
-    "full_session": "2026-12-23",
-    "sha256": "91afac91fdde1d13485c3f71420b271b1fa3a4d5060d4591a28faf28abfe74ac",
-    "start": "2025-06-21"
+    "full_session": "2026-12-24",
+    "sha256": "fb37af14ef4f407a409226b685048a7b95b07dd38105ec05710c30585eee8e40",
+    "start": "2025-06-22"
   },
   "FUC.F": {
     "full_session": "2026-12-23",
@@ -265,179 +265,179 @@
     "start": "2025-06-21"
   },
   "GEV": {
-    "full_session": "2026-12-22",
-    "sha256": "45c57bf822394d9caa2af1757ab5e6174306516d0de11b69c42b6380bea9c9f4",
-    "start": "2025-06-20"
+    "full_session": "2026-12-24",
+    "sha256": "52ae22d6065a9fe8f0a28654e6af8a047f3fa4d895779f2cab9b080b0556bf18",
+    "start": "2025-06-22"
   },
   "GOOG": {
-    "full_session": "2026-12-22",
-    "sha256": "81edcc06593f5f84765abbe79087eb30e3357947e87c8d633e45ec5d9e95c043",
-    "start": "2025-06-20"
+    "full_session": "2026-12-24",
+    "sha256": "c713fbf57bac0af239b2d69a644145dc73b28d8d9cc3b1b1b397621709d82513",
+    "start": "2025-06-22"
   },
   "GTLB": {
-    "full_session": "2026-12-23",
-    "sha256": "663a48f225c5317b90a3d0e8284ba5789f701c0b2a5e522d5ec4e7885dc44eca",
-    "start": "2025-06-21"
+    "full_session": "2026-12-24",
+    "sha256": "4e108ad6e045b134b4572a3e71f69225a95a48c936d1b41fffd7b6e29a1a46d5",
+    "start": "2025-06-22"
   },
   "HOOD": {
-    "full_session": "2026-12-23",
-    "sha256": "f56cc3f4344e06df012a9f314510130653078962ecf3548bef860c27e9de3c59",
-    "start": "2025-06-21"
+    "full_session": "2026-12-24",
+    "sha256": "5c47ad74bf678c2030c0868893bfadfa06be7feb9ae69984c032f0ebfa9de0a4",
+    "start": "2025-06-22"
   },
   "INTC": {
-    "full_session": "2026-12-23",
-    "sha256": "52ff1365244f086f5d287d469ae4e3c9eaedcb29009d46b4245b987e34769523",
-    "start": "2025-06-21"
+    "full_session": "2026-12-24",
+    "sha256": "de4c9aea0e81490ee0b0db8eb355953d99b94adc414de1c92fff4b9ac3fcb794",
+    "start": "2025-06-22"
   },
   "ISRG": {
-    "full_session": "2026-12-23",
-    "sha256": "f7d95a223186b010df858f5ec223e7a88f35e6a7761786e65e03dd7e43e9742d",
-    "start": "2025-06-21"
+    "full_session": "2026-12-24",
+    "sha256": "57f6044d50415301da20511e183c03e16724a3984eadc1d6ac131ae06a035481",
+    "start": "2025-06-22"
   },
   "KTOS": {
-    "full_session": "2026-12-23",
-    "sha256": "da0b24274e01ec68d7c8184cf61baf063f1b04fa73f0d79288fea8a0c313a6c7",
-    "start": "2025-06-21"
+    "full_session": "2026-12-24",
+    "sha256": "459a2e07f78bd4ddaba2750e30970533992b221c3d9106bbfddf7d37a1c22ee5",
+    "start": "2025-06-22"
   },
   "LAC": {
-    "full_session": "2026-12-23",
-    "sha256": "2b57de990b854cba95217cf4a670a9bcc78683b78eb905ffcbde9136ad9eca35",
-    "start": "2025-06-21"
+    "full_session": "2026-12-24",
+    "sha256": "20ea7dae59932c80d3b4a352a7d677382516d34e6700807ceeb33c4c8a4597f9",
+    "start": "2025-06-22"
   },
   "LCID": {
-    "full_session": "2026-12-23",
-    "sha256": "aa60e22277506f74fb7c5da17f2b2d11f47d00606731bf435d6d8bb2164ead96",
-    "start": "2025-06-21"
+    "full_session": "2026-12-24",
+    "sha256": "31e61ce459482a4849eee22b7b478ba0ef02d2028758ed420a2e126b787a7967",
+    "start": "2025-06-22"
   },
   "LH": {
-    "full_session": "2026-12-22",
-    "sha256": "a8897898c38e317874f742faa26d95c18ca14ea34a1e2932a2570ce23b6b1eb4",
-    "start": "2025-06-20"
+    "full_session": "2026-12-24",
+    "sha256": "21480c8939cd232975a3fba0d4ebf48978d3faf8ed7b7bdb2e309801c01c3f1e",
+    "start": "2025-06-22"
   },
   "LLY": {
-    "full_session": "2026-12-22",
-    "sha256": "611aa7b782ad0b6c0d5cc6a4852298f6655afc550ddec980a19e74b74d374826",
-    "start": "2025-06-20"
+    "full_session": "2026-12-24",
+    "sha256": "4c2d6fbf824ac587d06a5b4a398856b1c350a6cc9b3488841ae69883170b1764",
+    "start": "2025-06-22"
   },
   "LMND": {
-    "full_session": "2026-12-23",
-    "sha256": "3cdf916be74af5a66c203b513da6af3246124f2c2b20c6a3e387465c14c7a54a",
-    "start": "2025-06-21"
+    "full_session": "2026-12-24",
+    "sha256": "aa58af4c99ff645d786453dcf7a934374d80ff89f9a180e4df31539d34723b01",
+    "start": "2025-06-22"
   },
   "LUNR": {
-    "full_session": "2026-12-23",
-    "sha256": "929b52c5b4523b302c1b5eb22ca2364308cd74a653c7b20122226c423a18190b",
-    "start": "2025-06-21"
+    "full_session": "2026-12-24",
+    "sha256": "9a0fcbd1769d5e3905b7653671c86398c049f8b0123ef60da9bccdf930362ff3",
+    "start": "2025-06-22"
   },
   "LWLG": {
-    "full_session": "2026-12-23",
-    "sha256": "90b760dc728b285668be99d6b8618aaf7fcff70939302677a98a988040edfab8",
-    "start": "2025-06-21"
+    "full_session": "2026-12-24",
+    "sha256": "f870a39271da3471cbbedc53b4b2c3492da24348d7f71ffc33943ce8388dd677",
+    "start": "2025-06-22"
   },
   "MA": {
-    "full_session": "2026-12-22",
-    "sha256": "68a962679e988da9c03d4a1fb7367332c9a277757c42f61d894b7f2538fc3a86",
-    "start": "2025-06-20"
+    "full_session": "2026-12-24",
+    "sha256": "7dd807380002b12291736fa515fc4432b831be6b0b9ef1e9f4fdf3f5946e69bf",
+    "start": "2025-06-22"
   },
   "MDB": {
-    "full_session": "2026-12-23",
-    "sha256": "443091a1f885d95ebb9f7915a3347afb668b5c541040fccc6a1e73c68b5b933b",
-    "start": "2025-06-21"
+    "full_session": "2026-12-24",
+    "sha256": "eb2e156cbe8fba53aa34845db98d9bb61b23e04db06031bbf996e2fbec06b4fc",
+    "start": "2025-06-22"
   },
   "MELI": {
-    "full_session": "2026-12-23",
-    "sha256": "f00678cd3a0409065714537175a6690ca43c203224c25c68b5f153535510aec7",
-    "start": "2025-06-21"
+    "full_session": "2026-12-24",
+    "sha256": "16438f529084393a76ea36ef52a1285071d07ec579e4779b8edb30b74e40fa8c",
+    "start": "2025-06-22"
   },
   "META": {
-    "full_session": "2026-12-22",
-    "sha256": "5e04e9d38f5888159ec50db243de9a4ba9508d2a18aaf0b80aa1674b6d542d30",
-    "start": "2025-06-20"
+    "full_session": "2026-12-24",
+    "sha256": "f810f674942929692714efe66155e755ae44665a6c5118567c9f6fd9d0153620",
+    "start": "2025-06-22"
   },
   "MP": {
-    "full_session": "2026-12-23",
-    "sha256": "92a0b9954b906b4e8d9e4bab881fe0ffc53e22bbf5d4b6f8cd5fcb71dba183af",
-    "start": "2025-06-21"
+    "full_session": "2026-12-24",
+    "sha256": "23ff8df0787a20b1b35322c3a1a890f854a9e0328203628faf8da97c538486c0",
+    "start": "2025-06-22"
   },
   "MRVL": {
-    "full_session": "2026-12-22",
-    "sha256": "c0e34ccc6dbf32455a1e69e1dcaf78f1e0ad4d83819fbd12770c4cc0d76ef3f2",
-    "start": "2025-06-20"
+    "full_session": "2026-12-24",
+    "sha256": "78d08281d78f931b0c56d78f9c75ed39524e6a2174620dd29463da9bc34cb271",
+    "start": "2025-06-22"
   },
   "MSFT": {
-    "full_session": "2026-12-22",
-    "sha256": "7c035859e493d80d9a84b68c9e006035b3d40e23746d64bca4989f502953b4e4",
-    "start": "2025-06-20"
+    "full_session": "2026-12-24",
+    "sha256": "3acf233a757bdc0daf142ecedcff626973119fc99506e3d8ad3ff4fc1c932737",
+    "start": "2025-06-22"
   },
   "MSTR": {
-    "full_session": "2026-12-23",
-    "sha256": "2811aba4014ec7a2ed5cfff00892819ce493444b4079bec7becfbe80741ebf15",
-    "start": "2025-06-21"
+    "full_session": "2026-12-24",
+    "sha256": "3c36f66867becb7232bab111fd2bf6f9dd9eeadb457fa5e6af626dbe9814570f",
+    "start": "2025-06-22"
   },
   "MTLS": {
-    "full_session": "2026-12-23",
-    "sha256": "ff58d66f975b83d7ce2eeb62d78af302080b337725b07d404bed7b254ab3ff6b",
-    "start": "2025-06-21"
+    "full_session": "2026-12-24",
+    "sha256": "039c38f198735d34f7d579ccc159da0a6ddc27c5c8f78d23786de54e767e330b",
+    "start": "2025-06-22"
   },
   "MU": {
-    "full_session": "2026-12-22",
-    "sha256": "07256452a94df8fb073c9f3a88b906308f49f355a2240d65e8c559e879551820",
-    "start": "2025-06-20"
+    "full_session": "2026-12-24",
+    "sha256": "19b98fdef810d67d0cdd00d49a4b7c1794ea6dff7563a321492dfef8c4ca786a",
+    "start": "2025-06-22"
   },
   "NBIS": {
-    "full_session": "2026-12-23",
-    "sha256": "08c522c316630a8170a959ca54b01526cca6001a22e3b0df2bbcd8b4a7a68aaf",
-    "start": "2025-06-21"
+    "full_session": "2026-12-24",
+    "sha256": "6afb3c876e369ae25046a9e14093ee7c58e4b1d41bdc1ffa432bef3abbc46d90",
+    "start": "2025-06-22"
   },
   "NET": {
-    "full_session": "2026-12-23",
-    "sha256": "4870b8f2080ab93c9f077daf3a7ab30da21198b93083f3a5b774efaf09d3e260",
-    "start": "2025-06-21"
+    "full_session": "2026-12-24",
+    "sha256": "3e7d3c5046b9c9469686ea2392bcc3b994cc81b2f62f47265fe6ab2bcba9152d",
+    "start": "2025-06-22"
   },
   "NIB.F": {
-    "full_session": "2026-12-18",
-    "sha256": "16c8768fee055477de598641905f7f4de38fdcbba57c371510713ea0a12fbc03",
-    "start": "2025-06-16"
+    "full_session": "2026-12-23",
+    "sha256": "e956278ddf0c4a2c338da2b6f37168a1771864c49b83b83af60f2f0690fdb339",
+    "start": "2025-06-21"
   },
   "NOMD": {
-    "full_session": "2026-12-22",
-    "sha256": "7ec4368c2a3651836d5663820b9eb824c13bbe66fd279696f1b4241bc55087d9",
-    "start": "2025-06-20"
+    "full_session": "2026-12-24",
+    "sha256": "3e2af711d72baab19211a4ea12e2d6a2048fda8d7092034dbfbff6118e55e4c6",
+    "start": "2025-06-22"
   },
   "NPWR": {
-    "full_session": "2026-12-23",
-    "sha256": "229c479e77332bf08b4ebfc93f2e5c579502eda20ca1a48aedab718c8e1af746",
-    "start": "2025-06-21"
+    "full_session": "2026-12-24",
+    "sha256": "678daf77908948b77aa0c33479d107d2a6ab1b65a88ff247f8c6a03ce6ace1b2",
+    "start": "2025-06-22"
   },
   "NVDA": {
-    "full_session": "2026-12-22",
-    "sha256": "8f79b1625655d3f14d07ca86dc18740bcc92f6c8b2cd96d8bac4f4ab09129674",
-    "start": "2025-06-20"
+    "full_session": "2026-12-24",
+    "sha256": "972b9a3d789dc77c873d4be90933601b9c42ff63149bd34104873843aafe4e28",
+    "start": "2025-06-22"
   },
   "OKTA": {
-    "full_session": "2026-12-23",
-    "sha256": "c0d05aaeadd58468acd4cc249a39b87e26101450083b0dbb603490e1c1e9c881",
-    "start": "2025-06-21"
+    "full_session": "2026-12-24",
+    "sha256": "208a0de79ec418083d6fdef01439ae7dd397797aab757c1f85b1d1b286ecff70",
+    "start": "2025-06-22"
   },
   "ONDS": {
-    "full_session": "2026-12-23",
-    "sha256": "7f2a668f35375d61c41cec10a78c07a61fe50ddb02594ab693134ca97de850fc",
-    "start": "2025-06-21"
+    "full_session": "2026-12-24",
+    "sha256": "323b7b054bfbf6af27702d1c2a42104a2e507c9e24bd5b03fd36efa64219580c",
+    "start": "2025-06-22"
   },
   "ORCL": {
-    "full_session": "2026-12-22",
-    "sha256": "60100e45d2752dba6af822d1f0e46feafc32b42deec6f328c8b7ab9bf562aae4",
-    "start": "2025-06-20"
+    "full_session": "2026-12-24",
+    "sha256": "cadac7d0e12c0dddbd5c5465a0bc5e4117b27cab00249490a9a6daa40a5281ce",
+    "start": "2025-06-22"
   },
   "P": {
-    "full_session": "2026-12-23",
-    "sha256": "c8eaf3b0fb60c0b25798193906f8369793e93fdb3160fe03c326a0a3246dd641",
-    "start": "2025-06-21"
+    "full_session": "2026-12-24",
+    "sha256": "eca8400e51daea9c42618da9578289330f82adbbd4a38e85f7297ef51a6660ec",
+    "start": "2025-06-22"
   },
   "PANW": {
-    "full_session": "2026-12-23",
-    "sha256": "f0dd756d4fbc099f469293a285ffe46be2aa033ee05da6d47cf3ede333873e1a",
-    "start": "2025-06-21"
+    "full_session": "2026-12-24",
+    "sha256": "aa187b46157f27da46bb06fad888a846050571f4cfe3f440f2f2ad92c74e4c60",
+    "start": "2025-06-22"
   },
   "PARRO.PA": {
     "full_session": "2026-12-18",
@@ -445,44 +445,44 @@
     "start": "2025-06-16"
   },
   "PATH": {
-    "full_session": "2026-12-23",
-    "sha256": "298d03cadb52ebeade717c54c0380985ef5e3e3ac39fa7406081301b5a819270",
-    "start": "2025-06-21"
+    "full_session": "2026-12-24",
+    "sha256": "41052c2b97e250c0df5b58e7ce2c94f2f9fc9ac80338af1c74a679643a72f2c2",
+    "start": "2025-06-22"
   },
   "PDYN": {
-    "full_session": "2026-12-23",
-    "sha256": "863a96f906aeb5b34c02f9c7e53f856c9b016daeb31883cf3ef2cd6855991634",
-    "start": "2025-06-21"
+    "full_session": "2026-12-24",
+    "sha256": "4256fcf00a6cf08ec1a3241c13ba5a4e6c25e7daac3a98126e68d1cdd997420a",
+    "start": "2025-06-22"
   },
   "PL": {
-    "full_session": "2026-12-23",
-    "sha256": "7ba5ad8cdb1827102fb9abaa84d4894ff066a6d7c66f9b6206a3b81f3a79a3e8",
-    "start": "2025-06-21"
+    "full_session": "2026-12-24",
+    "sha256": "f91f4832009393561396eb27af5bc1628f4fa769c50671e4ddb4be51eb480066",
+    "start": "2025-06-22"
   },
   "PLS.AX": {
-    "full_session": "2026-12-23",
-    "sha256": "b3e6f5282fdfe8e427015d2873c650448e63b45b0fd9b3dda970c3fc4c02e974",
-    "start": "2025-06-21"
+    "full_session": "2026-12-24",
+    "sha256": "8925aee72d0d6371dfe9bb21c484d327d97700f87a16ad59a0621b25b9d2aa1f",
+    "start": "2025-06-22"
   },
   "PLTR": {
-    "full_session": "2026-12-23",
-    "sha256": "8e6a48582cd17c62ba6b12f0914ab580dddb1cbf7f35a03ff423aee920632794",
-    "start": "2025-06-21"
+    "full_session": "2026-12-24",
+    "sha256": "7300b81e2bdcc7f2d0be2a602dd84c8a4aedea59b24556ad20ea72b8923a9ec2",
+    "start": "2025-06-22"
   },
   "POET": {
-    "full_session": "2026-12-23",
-    "sha256": "8a623852135d8a76f0fa7b86bbe5129dec22b475825daee37e03dfc2c396733c",
-    "start": "2025-06-21"
+    "full_session": "2026-12-24",
+    "sha256": "13f24cbbbb97b43c26027ac320bae6c9674d8f9e8764ef4c6186d09d26f87c7b",
+    "start": "2025-06-22"
   },
   "POWL": {
-    "full_session": "2026-12-22",
-    "sha256": "b6b8e80541fa14f9be9619f2d72243467122059cbb9a89f731ca335cf34349e1",
-    "start": "2025-06-20"
+    "full_session": "2026-12-24",
+    "sha256": "323aa982ef7b01355b745aea62f22a7aa2973915151faeeb641baf4dc009613e",
+    "start": "2025-06-22"
   },
   "PRLB": {
-    "full_session": "2026-12-23",
-    "sha256": "95c86bb537468deb29a1d8e5d07167278307de2b675e23361a90d97187e9c917",
-    "start": "2025-06-21"
+    "full_session": "2026-12-24",
+    "sha256": "23c82feb8ca7c3c9c3bcdaaa79947b2ec2cf4b5dea814c735f05365dae64dd2e",
+    "start": "2025-06-22"
   },
   "PRX.AS": {
     "full_session": "2026-12-18",
@@ -490,124 +490,124 @@
     "start": "2025-06-16"
   },
   "PRY.MI": {
-    "full_session": "2026-12-18",
-    "sha256": "cefd6b0171c50cb409a1064f60b0f43d898910eca4cd1740da3f15f43f6f26ab",
-    "start": "2025-06-16"
+    "full_session": "2026-12-23",
+    "sha256": "a73acf8cf56fa169ef23a068d2be4c62066548507cb7005e77085d91efef1918",
+    "start": "2025-06-21"
   },
   "PWR": {
-    "full_session": "2026-12-23",
-    "sha256": "6a14a4c9d404bab33eecc329544578dc012bffc96ccfb6824f5e7bca85018443",
-    "start": "2025-06-21"
+    "full_session": "2026-12-24",
+    "sha256": "29a5616db305b1bbdc95ccd1b1a289866dfc293a3edbba5e76c81133b412214e",
+    "start": "2025-06-22"
   },
   "PYPL": {
-    "full_session": "2026-12-22",
-    "sha256": "e08e3ec07a0aef7c16283855b54df0deaaa03e71a2f03dd8ecda9e9858fd44f1",
-    "start": "2025-06-20"
+    "full_session": "2026-12-24",
+    "sha256": "e169ff2d582d6930e1ec991dcfd5403edab24a18a92237cc3c2a287380110e3e",
+    "start": "2025-06-22"
   },
   "QCOM": {
-    "full_session": "2026-12-22",
-    "sha256": "6fdc003bb61c0243d498cf835242201fa8656981218092300af874712ab06195",
-    "start": "2025-06-20"
+    "full_session": "2026-12-24",
+    "sha256": "ab0700dc7f18cc59e3a68c2fbbe43a44158784f53de1b00e576d87a69735927c",
+    "start": "2025-06-22"
   },
   "RBLX": {
-    "full_session": "2026-12-23",
-    "sha256": "8bed99dc41f43c93715a8d3529079d6fbddd595e8ba8fdec63d9090f88815531",
-    "start": "2025-06-21"
+    "full_session": "2026-12-24",
+    "sha256": "3fef1f96016427175f4713c591462598a370327117bc1bd6496fe9d747e98efd",
+    "start": "2025-06-22"
   },
   "RIO": {
-    "full_session": "2026-12-22",
-    "sha256": "9d406b2425c4387f94b28b68ca765456734b7c4b96e3bfd2a9c985c35a5e9f44",
-    "start": "2025-06-20"
+    "full_session": "2026-12-24",
+    "sha256": "153196988fb9f5641b6f74b29fd5a4c9d95fb0ad826f65da74708c966f5faff9",
+    "start": "2025-06-22"
   },
   "RKLB": {
-    "full_session": "2026-12-23",
-    "sha256": "61f828c648a0ee14e2483eb9ce95ffa9e2a8b3e8807b9e9d3ccab2ae2b872f70",
-    "start": "2025-06-21"
+    "full_session": "2026-12-24",
+    "sha256": "3f564e44fc57111088197fc0519ebb794206527e0a4f95481711fd6c5afd7859",
+    "start": "2025-06-22"
   },
   "RTX": {
-    "full_session": "2026-12-22",
-    "sha256": "36e0ec9d55904c73e686cd898af0eea585f9c4e93a8c48bc332c34ac2d76b5c0",
-    "start": "2025-06-20"
+    "full_session": "2026-12-24",
+    "sha256": "93ed1585e395bd66d4663a0974683ee18926fe2896988c1f85583e9c7a00d766",
+    "start": "2025-06-22"
   },
   "RXRX": {
-    "full_session": "2026-12-23",
-    "sha256": "813593f32f5b400806831852d2eff184cae2a5d226db23abda4989ce6f62ab02",
-    "start": "2025-06-21"
+    "full_session": "2026-12-24",
+    "sha256": "d8965623c5be89a1ec2826a5cd00e2681db2bf636fd4f2087547f593f9dec1fd",
+    "start": "2025-06-22"
   },
   "RZLV": {
-    "full_session": "2026-12-23",
-    "sha256": "779f5c84d27eb3028ae73f37c79032cf6bb0b61736e7017bcb46532f1379b680",
-    "start": "2025-06-21"
+    "full_session": "2026-12-24",
+    "sha256": "21ff362cc60e7c1a58b98e3900e069246c10588d447b31b7e4bec3ad6a399166",
+    "start": "2025-06-22"
   },
   "SCCO": {
-    "full_session": "2026-12-22",
-    "sha256": "c898a9e7fd5a23aa8dbfdfdb032de5504cf3e13143d7985ab3345a8df7be9830",
-    "start": "2025-06-20"
+    "full_session": "2026-12-24",
+    "sha256": "0e6861f9cf45ce235e78833e1317a48ff8a47fc712bda34b02c09785b7081725",
+    "start": "2025-06-22"
   },
   "SGML": {
-    "full_session": "2026-12-23",
-    "sha256": "baeefae994ff2782736e69ff97aec34f0c4b3f2fc2e773ddad18278eb28d0f86",
-    "start": "2025-06-21"
+    "full_session": "2026-12-24",
+    "sha256": "39a7e13f84316ba2fcb77555adf999cdf0132d933dd0e7a9e323e5410fc08aa4",
+    "start": "2025-06-22"
   },
   "SNG.DE": {
-    "full_session": "2026-12-18",
-    "sha256": "a6da88ef86961fa6185e7ee90a5ab0246d94692ec897b23833ef49945971ff15",
-    "start": "2025-06-16"
+    "full_session": "2026-12-23",
+    "sha256": "b0a02979ff099c1af8086edf8e860d517d31dbddba068877fd9c1f038728c345",
+    "start": "2025-06-21"
   },
   "SNOW": {
-    "full_session": "2026-12-23",
-    "sha256": "017e60a59f5fdf717e381303b70a12d4bf0f45c917296ddb600907474b51dbc9",
-    "start": "2025-06-21"
+    "full_session": "2026-12-24",
+    "sha256": "e48e2b9160aed7daa8d5c031be773e9f304913831ae3a752736d9c6aae33fe8b",
+    "start": "2025-06-22"
   },
   "SNPS": {
-    "full_session": "2026-12-23",
-    "sha256": "20d905d21e98f11bc9213225a25a97dc2ca6169b6ae1423bdaf62814ea352ab0",
-    "start": "2025-06-21"
+    "full_session": "2026-12-24",
+    "sha256": "748ca64abd2ddb375de3dea598d3d6ead662c0b7543459abd714f4bcf131fc16",
+    "start": "2025-06-22"
   },
   "SOFI": {
-    "full_session": "2026-12-23",
-    "sha256": "39d2e32de17eac6e9881e0ab6587da3555194711d3e9328e2d9e6ac18b07ebb2",
-    "start": "2025-06-21"
+    "full_session": "2026-12-24",
+    "sha256": "11a85ccef01ae363c4df429e1891691b6ce1c2dac3f33a1f30cb2f7f7d339b7e",
+    "start": "2025-06-22"
   },
   "SPCE": {
-    "full_session": "2026-12-23",
-    "sha256": "927ea2fc81a327b44e38bd04544a3fcb7404b1d70d72655bc9b87f88df2312f6",
-    "start": "2025-06-21"
+    "full_session": "2026-12-24",
+    "sha256": "6bf7d2e071e66efc32b9f699d35e588cc0c0b28e90451c2725385edb0f16dd1f",
+    "start": "2025-06-22"
   },
   "SPCX": {
-    "full_session": "2026-12-23",
-    "sha256": "6c2176b3bf68e19b266a64aee3d19292ed0b83f3e924520683d77bf88c24538e",
-    "start": "2025-06-21"
+    "full_session": "2026-12-24",
+    "sha256": "69693e83650896039e6ec5f4df98c5936b2a25722800aa43085433afc7a4ccb5",
+    "start": "2025-06-22"
   },
   "SPOT": {
-    "full_session": "2026-12-23",
-    "sha256": "3b6cc12dd9a35f3152567c1ea2796fe00d063ab7643267c354fc8105ba0025b1",
-    "start": "2025-06-21"
+    "full_session": "2026-12-24",
+    "sha256": "ab42399222f716fb0a9004bb62f65d44af7f6bec99f218ade887301bc5d3bd77",
+    "start": "2025-06-22"
   },
   "SQM": {
-    "full_session": "2026-12-22",
-    "sha256": "99576b4964d6b6152f5d321cde72d8456a1518adcb89b75340c9123800816467",
-    "start": "2025-06-20"
+    "full_session": "2026-12-24",
+    "sha256": "fca0acbdff1196b3855fb93b7c9544c0989119220d26df59cf5eedb4dc22c38a",
+    "start": "2025-06-22"
   },
   "SSU.VI": {
-    "full_session": "2026-12-18",
-    "sha256": "86a22cb3b580352f0fada25c001ea7f256f2d6c8a93e28f08ff7c8c69919f1e2",
-    "start": "2025-06-16"
-  },
-  "SSUN.VI": {
-    "full_session": "2026-12-18",
-    "sha256": "e9ac6b74a668508a7ef79cbdb3f4a105fdf06593bc8199e4f36698143499c8dd",
-    "start": "2025-06-16"
-  },
-  "SSYS": {
     "full_session": "2026-12-23",
-    "sha256": "c435346e66f579b836af3cd4bda68593dd330e311bf8f24eabd9d1f43fedd477",
+    "sha256": "4b508ec0a91c9ca0902a8a1d7b4aadf56162eb830639f26def18bd2655804905",
     "start": "2025-06-21"
   },
+  "SSUN.VI": {
+    "full_session": "2026-12-23",
+    "sha256": "85ae559c83f74cb36fc77731818248c41117c9616d57233908e3e729870dd4e3",
+    "start": "2025-06-21"
+  },
+  "SSYS": {
+    "full_session": "2026-12-24",
+    "sha256": "862cce8cc3601151e1f3dd57129fc5d7eddad2657ed2078d61385f93d19daff8",
+    "start": "2025-06-22"
+  },
   "STX": {
-    "full_session": "2026-12-22",
-    "sha256": "9fa84a7db6b9a8cb3c3ff6fb0bea248fa2e5c62df955906182946fc1e6367ed1",
-    "start": "2025-06-20"
+    "full_session": "2026-12-24",
+    "sha256": "8880650bc5fe85c88e1ea93fc04e2406e3d1b1955d585b3013a5cfc347df157e",
+    "start": "2025-06-22"
   },
   "SU.PA": {
     "full_session": "2026-12-18",
@@ -615,9 +615,9 @@
     "start": "2025-06-16"
   },
   "TCEHY": {
-    "full_session": "2026-12-23",
-    "sha256": "13673f1b9ee927bb6db133a1e8e4baac4d634809fc945b18e10aed9f748bb932",
-    "start": "2025-06-21"
+    "full_session": "2026-12-24",
+    "sha256": "e48e0ac3e5887bd61d3d484c653b822870c38de065a2310679d5ea642432f94a",
+    "start": "2025-06-22"
   },
   "TDY": {
     "full_session": "2026-12-23",
@@ -625,69 +625,69 @@
     "start": "2025-06-21"
   },
   "TSLA": {
-    "full_session": "2026-12-23",
-    "sha256": "216080d07f548d0e0958ca52ae608aec978b026c3ded59e5dc2f53477af2a9a0",
-    "start": "2025-06-21"
+    "full_session": "2026-12-24",
+    "sha256": "057e97b8d30c09df66be7bce49117f8e7731ba092a77b27ee6903e03a929f217",
+    "start": "2025-06-22"
   },
   "TSM": {
-    "full_session": "2026-12-22",
-    "sha256": "4e83056e9e545422788b21a3d8eb720b6ee991a1bc3443875a1efa9cc9a936d8",
-    "start": "2025-06-20"
+    "full_session": "2026-12-24",
+    "sha256": "ec12691808e4b62046aaff05101f53297223dedb78275f3851147c0c37f6cfd1",
+    "start": "2025-06-22"
   },
   "TWST": {
-    "full_session": "2026-12-23",
-    "sha256": "19a1d49edf8c445f9acc4934a727c94cdb3cbc50ceebb44f6187bec32de0e8ad",
-    "start": "2025-06-21"
+    "full_session": "2026-12-24",
+    "sha256": "68fd449cd2bd2f1044361eff807ed79350297ae0fdeba0c51ec4d986af2bab4b",
+    "start": "2025-06-22"
   },
   "TX": {
-    "full_session": "2026-12-23",
-    "sha256": "c7befc8894b40cf7e6185e7fc53036024589686f9595da2cfde886e6065539f8",
-    "start": "2025-06-21"
+    "full_session": "2026-12-24",
+    "sha256": "7e032cb3a6fd1113181ae214895d7777c0d873842b42af71c1cb30a7779aa062",
+    "start": "2025-06-22"
   },
   "TXN": {
-    "full_session": "2026-12-22",
-    "sha256": "156e197ec5d282d9e527730c8a2cb275078d058a1c071e5d4b871f9f30d63f86",
-    "start": "2025-06-20"
+    "full_session": "2026-12-24",
+    "sha256": "51ef51b980a434b92a0acee12345df84c2712f67bddbda9d159486c5014f26a8",
+    "start": "2025-06-22"
   },
   "UBER": {
-    "full_session": "2026-12-23",
-    "sha256": "1d828573b115682130b3ce6b0e753403c6228d6a80d79350448b14cfc144ca16",
-    "start": "2025-06-21"
+    "full_session": "2026-12-24",
+    "sha256": "79a1cbba9b93f66eba23041ac1b3c38fe37c970800ff5fc9b626900f718c03a4",
+    "start": "2025-06-22"
   },
   "V": {
-    "full_session": "2026-12-22",
-    "sha256": "5b17a6b10678dac296600bedfbd28d2f643599ff3e7a6e09edc2ccd815ae9406",
-    "start": "2025-06-20"
+    "full_session": "2026-12-24",
+    "sha256": "bbefdb38e1b0f1cbd0e104b2504b83da4804ccea484a54eae8d48c847b0ca5fe",
+    "start": "2025-06-22"
   },
   "VALE": {
-    "full_session": "2026-12-22",
-    "sha256": "497ab6d7624736801fbc9c85fb9ea202aa9b38e19d20ee95398c51931eb01272",
-    "start": "2025-06-20"
+    "full_session": "2026-12-24",
+    "sha256": "8b051c417530ec8db2ceaef95a91fdd949358b2dc4146f64feb758d6427bb46f",
+    "start": "2025-06-22"
   },
   "VLO": {
-    "full_session": "2026-12-22",
-    "sha256": "8aaca08428b87bfe8905243c594d2d85e93a92bd85a237bbe938197a032104da",
-    "start": "2025-06-20"
+    "full_session": "2026-12-24",
+    "sha256": "c818edc54fe153cdaa2eab362bd923ce632e3b6adde7a7478db013079464b444",
+    "start": "2025-06-22"
   },
   "VLTO": {
-    "full_session": "2026-12-22",
-    "sha256": "b5f7fa200fca9afa914d246e8642d3c3057f159ef098fd90863ce0a8eb229781",
-    "start": "2025-06-20"
+    "full_session": "2026-12-24",
+    "sha256": "03cd1c2c7f09d91d298123531e6ea01f24d1fae0b9160ba62910862278cf09e3",
+    "start": "2025-06-22"
   },
   "VRT": {
-    "full_session": "2026-12-22",
-    "sha256": "e9e395194f9f311195e981c7962476a211c6b74ea324d33671dd84e58ba3dec4",
-    "start": "2025-06-20"
+    "full_session": "2026-12-24",
+    "sha256": "c59596729a50bb7bb4bb02320dd228bf892676f6a1ed5b8988d640d045c6bf10",
+    "start": "2025-06-22"
   },
   "VST": {
-    "full_session": "2026-12-22",
-    "sha256": "5afcbaac48c3f05d4cc32161171ec4059a9d89d57cafc4fec148f99fafeffe05",
-    "start": "2025-06-20"
+    "full_session": "2026-12-24",
+    "sha256": "0f336a44f9bcf287e56370b54362d1f133e9f462f1ca646ff92edf3534980e72",
+    "start": "2025-06-22"
   },
   "WDC": {
-    "full_session": "2026-12-22",
-    "sha256": "6b619d160785c2682258408ebc5f53e523cf63d6576df1eceb8d13b1d068862d",
-    "start": "2025-06-20"
+    "full_session": "2026-12-24",
+    "sha256": "9c5371fb3fd7be37c7c8b584686f49ebc657368dc162dff8328f7354327658c1",
+    "start": "2025-06-22"
   },
   "WTI": {
     "full_session": "2026-12-22",
@@ -695,19 +695,19 @@
     "start": "2025-06-20"
   },
   "WULF": {
-    "full_session": "2026-12-23",
-    "sha256": "88a3a990a53edb03e1981eae0b23522a923589c7f1d3def07f9f2d7248935058",
-    "start": "2025-06-21"
+    "full_session": "2026-12-24",
+    "sha256": "76d517cba5dd961ea7117490822ea3fa548d301da60b3784ebbee95e3e02c591",
+    "start": "2025-06-22"
   },
   "XMTR": {
-    "full_session": "2026-12-23",
-    "sha256": "dd37b025141290f1de0d3a0225b5affb4227c3829b7d1a9c8bf30e1c454ded65",
-    "start": "2025-06-21"
+    "full_session": "2026-12-24",
+    "sha256": "650fb9f116bf7cf6e6c81a302d7cab0231c20b83049236407740df8c2c5cd763",
+    "start": "2025-06-22"
   },
   "XYL": {
-    "full_session": "2026-12-22",
-    "sha256": "948e9380d3076be995e9918986e3b612d0ece6b945351ef0dabf2930fde64234",
-    "start": "2025-06-20"
+    "full_session": "2026-12-24",
+    "sha256": "75e3dd6cda0cf39b286ecf31a2c938db7447c4cb4c2765080521d2bf87968fee",
+    "start": "2025-06-22"
   },
   "YEC.F": {
     "full_session": "2026-12-23",
