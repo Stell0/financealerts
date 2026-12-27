@@ -130,9 +130,9 @@
     "start": "2025-06-22"
   },
   "BTC-USD": {
-    "full_session": "2026-12-25",
-    "sha256": "84f5381bcc19def829528dd7839e4a956d21fa5192f8a45c1d8aa953eb51fa95",
-    "start": "2025-06-23"
+    "full_session": "2026-12-26",
+    "sha256": "bc8df9862e647b18c301149b2390e2303b0d4532bfc882659fd4bbe98eac1274",
+    "start": "2025-06-24"
   },
   "CDNS": {
     "full_session": "2026-12-24",
